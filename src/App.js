@@ -23,13 +23,13 @@ function App() {
   return (
 <Router>
   <Routes>
-    <Route path="/" element={<Main></Main>}></Route>
-    <Route path="/js30"> </Route>
-    <Route path="/crypton" element={<CryptoMain></CryptoMain>}></Route>
-    <Route path="*" element={<ErrorPage></ErrorPage>}></Route>
-    <Route path='/crypton/coin' element={<CoinPage />}/>
-    <Route path='/crypton/coin/:coinId' element={<CoinPage />} />
-    <Route path='/worm' element={<Worm></Worm>}></Route>
+    // <Route path="/" element={<Main></Main>}></Route>
+    // <Route path="/js30"> </Route>
+    // <Route path="/crypton" element={<CryptoMain></CryptoMain>}></Route>
+    // <Route path="*" element={<ErrorPage></ErrorPage>}></Route>
+    // <Route path='/crypton/coin' element={<CoinPage />}/>
+    // <Route path='/crypton/coin/:coinId' element={<CoinPage />} />
+    // <Route path='/worm' element={<Worm></Worm>}></Route>
   </Routes>
 </Router>
   );
